@@ -33,7 +33,7 @@
     "lint": "bash bin/lint.sh"
   },
   "dependencies": {
-    "@opencode/plugin": "^2.2.7"
+    "@opencode/plugin": "^2.4.4"
   },
   "devDependencies": {
     "@opencode/schema": "2.3.2",
